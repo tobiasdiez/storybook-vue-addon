@@ -79,7 +79,7 @@
     "oxlint": "1.95.0",
     "oxlint-tsgolint": "7.0.2009",
     "rimraf": "6.1.4",
-    "rollup": "4.68.9",
+    "rollup": "4.69.0",
     "storybook": "10.6.9",
     "tsdown": "0.23.7",
     "typescript": "7.0.2",

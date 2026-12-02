@@ -21,10 +21,7 @@
         <h1>Acme</h1>
       </div>
       <div>
-        <span v-if="user" class="welcome"
-          >Welcome, <b>{{ user.name }}</b
-          >!</span
-        >
+        <span v-if="user" class="welcome">Welcome, <b>{{ user.name }}</b>!</span>
         <my-button v-if="user" size="small" label="Log out" @click="$emit('logout')" />
         <my-button v-if="!user" size="small" label="Log in" @click="$emit('login')" />
         <my-button

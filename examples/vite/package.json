@@ -11,22 +11,22 @@
     "build-storybook": "storybook build"
   },
   "dependencies": {
-    "vue": "3.5.44"
+    "vue": "3.5.46"
   },
   "devDependencies": {
-    "@babel/core": "8.1.0",
-    "@storybook/addon-docs": "10.6.5",
-    "@storybook/addon-links": "10.6.5",
-    "@storybook/vue3-vite": "10.6.5",
-    "@types/node": "26.6.6",
-    "@vitejs/plugin-vue": "6.0.10",
+    "@babel/core": "8.1.4",
+    "@storybook/addon-docs": "10.6.9",
+    "@storybook/addon-links": "10.6.9",
+    "@storybook/vue3-vite": "10.6.9",
+    "@types/node": "26.6.11",
+    "@vitejs/plugin-vue": "6.0.11",
     "@vue/tsconfig": "0.9.1",
     "babel-loader": "10.1.1",
-    "npm-run-all2": "9.0.4",
-    "storybook": "10.6.5",
+    "npm-run-all2": "9.1.0",
+    "storybook": "10.6.9",
     "storybook-vue-addon": "workspace:*",
     "typescript": "7.0.2",
-    "vite": "8.3.5",
+    "vite": "8.4.0",
     "vite-plugin-inspect": "12.1.0",
     "vue-loader": "17.4.2",
     "vue-tsc": "3.3.14"

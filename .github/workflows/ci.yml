@@ -68,7 +68,7 @@ jobs:
 
       - name: Publish and test example Storybook
         if: matrix.node == '22.x' && matrix.os == 'ubuntu-latest'
-        uses: chromaui/action@7a465b13039e8ea0d067a1808b0e364edcfab201 # v18.15.6
+        uses: chromaui/action@2f0d984e54aea2fabf88b41e3e0da424af44ede6 # v18.16.0
         with:
           projectToken: '574df7cc3736'
           # Don't wait until Chroma verified the build (for this we have the Github check)

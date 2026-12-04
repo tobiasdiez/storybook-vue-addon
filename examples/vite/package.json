@@ -19,7 +19,7 @@
     "@storybook/addon-links": "10.6.10",
     "@storybook/vue3-vite": "10.6.10",
     "@types/node": "26.6.11",
-    "@vitejs/plugin-vue": "6.0.11",
+    "@vitejs/plugin-vue": "6.1.0",
     "@vue/tsconfig": "0.9.1",
     "babel-loader": "10.1.1",
     "npm-run-all2": "9.1.0",

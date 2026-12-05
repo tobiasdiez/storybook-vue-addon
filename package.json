@@ -81,7 +81,7 @@
     "rimraf": "6.1.4",
     "rollup": "4.69.2",
     "storybook": "11.0.0",
-    "tsdown": "0.23.7",
+    "tsdown": "0.23.8",
     "typescript": "7.0.2",
     "vite": "8.4.1",
     "vitest": "5.1.2",

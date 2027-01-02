@@ -68,7 +68,7 @@ jobs:
 
       - name: Publish and test example Storybook
         if: matrix.node == '22.x' && matrix.os == 'ubuntu-latest'
-        uses: chromaui/action@b0823bc2fecb087fb3afb5166719089cb4862376 # v18.18.0
+        uses: chromaui/action@eebcb78905f6b78acdca530daa021bce5502cb90 # v18.19.1
         with:
           projectToken: '574df7cc3736'
           # Don't wait until Chroma verified the build (for this we have the Github check)
@@ -78,4 +78,4 @@ jobs:
 
       - name: Upload coverage
         if: matrix.node == '22.x' && matrix.os == 'ubuntu-latest'
-        uses: codecov/codecov-action@303a32d7a59b442fa8d48b6a1cc6825c09c847a5 # v7.1.1
+        uses: codecov/codecov-action@84b928902c8a96b3233d9019a0c1384c2a593d32 # v7.2.0

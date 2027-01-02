@@ -67,27 +67,27 @@
   "devDependencies": {
     "@nuxt/kit": "4.7.1",
     "@nuxt/schema": "4.7.1",
-    "@storybook/vue3-vite": "11.0.2",
-    "@types/node": "26.6.11",
+    "@storybook/vue3-vite": "11.1.2",
+    "@types/node": "26.6.12",
     "@vitest/coverage-v8": "5.1.2",
-    "@vue/compiler-core": "3.5.47",
+    "@vue/compiler-core": "3.5.48",
     "cross-env": "10.1.0",
     "fast-glob": "3.3.3",
     "jiti": "2.7.0",
-    "nodemon": "3.1.14",
-    "oxfmt": "0.81.0",
-    "oxlint": "1.96.0",
-    "oxlint-tsgolint": "7.0.2009",
-    "rimraf": "6.1.4",
-    "rollup": "4.70.0",
-    "storybook": "11.0.2",
-    "tsdown": "0.23.8",
-    "typescript": "7.0.2",
-    "vite": "8.4.1",
+    "nodemon": "3.1.15",
+    "oxfmt": "0.85.0",
+    "oxlint": "1.100.0",
+    "oxlint-tsgolint": "7.1.2000",
+    "rimraf": "6.1.7",
+    "rollup": "4.71.1",
+    "storybook": "11.1.2",
+    "tsdown": "0.23.13",
+    "typescript": "7.1.2",
+    "vite": "8.4.6",
     "vitest": "5.1.2",
-    "vue": "3.5.47",
-    "vue-tsc": "3.4.0",
-    "webpack": "5.113.0"
+    "vue": "3.5.48",
+    "vue-tsc": "3.4.5",
+    "webpack": "5.114.5"
   },
   "peerDependencies": {
     "@nuxt/kit": "^3 || ^4.0.0",
@@ -123,7 +123,7 @@
   "engines": {
     "node": ">=20.0.0"
   },
-  "packageManager": "pnpm@12.27.0",
+  "packageManager": "pnpm@12.31.0",
   "storybook": {
     "displayName": "Vue CSF",
     "supportedFrameworks": [
